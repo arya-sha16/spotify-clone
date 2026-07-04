@@ -1,0 +1,10 @@
+# Ignore large audio files (too large for GitHub's 100MB limit)
+songs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.log
